@@ -1,4 +1,4 @@
-[![](https://github.com/imagej/imagej-ui-swing/actions/workflows/build-main.yml/badge.svg)](https://github.com/imagej/imagej-ui-swing/actions/workflows/build-main.yml)
+[![Build Status](https://github.com/imagej/imagej-ui-swing/actions/workflows/build.yml/badge.svg)](https://github.com/imagej/imagej-ui-swing/actions/workflows/build.yml)
 
 ImageJ Swing UI
 ---------------
