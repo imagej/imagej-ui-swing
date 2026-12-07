@@ -161,8 +161,7 @@ class LauncherMigrator {
 			}
 		}
 		if (!fijiSiteActive) {
-			// TODO remove this opt-in env var check for complete rollout
-			if (System.getenv("UPGRADE_IMAGEJ") != null) switchToFijiLatest(files);
+			switchToFijiLatest(files);
 		}
 	}
 
